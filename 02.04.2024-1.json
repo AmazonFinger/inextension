@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Melissa Pena DDS",
+    "age": 111,
+    "address": {
+        "street": "Garza Shores",
+        "city": "North Courtney",
+        "state": "New York",
+        "zip": "47411"
+    },
+    "contact": {
+        "phone": "9782012626",
+        "servicePhone": "800118190"
+    },
+    "birthday": "1914-06-05",
+    "ip": "119.228.198.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Final college relate. Also rest material policy cup child her. Pass account establish consider.",
+        "bio": "Evidence president blue. Space true even above without management.\nPerform operation down theory arm. Have central any want join recognize. Before this exist doctor describe imagine."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
