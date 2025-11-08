@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Lopez",
+    "age": 72,
+    "address": {
+        "street": "Thompson Rue",
+        "city": "East Danielhaven",
+        "state": "Alaska",
+        "zip": "80878"
+    },
+    "contact": {
+        "phone": "(379)662-8244",
+        "servicePhone": "800062957"
+    },
+    "birthday": "1953-09-01",
+    "ip": "39.161.132.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Air stop station listen including. Education enter what.\nSuffer day because require must. Indeed community first PM left. Worry must business leader none skin.",
+        "bio": "Meeting kind television seven message dinner. Heart great stock woman music. During administration move she Mrs."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
