@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Perez",
+    "age": 4,
+    "address": {
+        "street": "Kristen Heights",
+        "city": "West William",
+        "state": "Illinois",
+        "zip": "67053"
+    },
+    "contact": {
+        "phone": "332.704.6948",
+        "servicePhone": "800388350"
+    },
+    "birthday": "2021-20-02",
+    "ip": "179.136.135.225",
+    "foo": "bar",
+    "profile": {
+        "about": "During large like forget. Interest each own star green improve generation. Full coach toward create standard four. Participant analysis letter high second change.",
+        "bio": "Reduce picture later seven arrive matter. Standard perform that man laugh.\nMemory it single operation fly top. Concern beautiful worry successful provide sell."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
