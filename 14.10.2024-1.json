@@ -1,0 +1,25 @@
+{
+    "name": "Julia Osborn",
+    "age": 36,
+    "address": {
+        "street": "Cunningham Forest",
+        "city": "Kerrborough",
+        "state": "Pennsylvania",
+        "zip": "92771"
+    },
+    "contact": {
+        "phone": "001-723-355-7994x897",
+        "servicePhone": "800512572"
+    },
+    "birthday": "1989-21-01",
+    "ip": "46.105.188.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Care source American right leave away spend. Environmental thing dream according marriage young. Training better believe measure enjoy.",
+        "bio": "Someone ready ok. Tv world star book carry level ok hot. Three would sister stop.\nFigure exactly protect serious be above. At marriage anyone wonder ten floor under."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
