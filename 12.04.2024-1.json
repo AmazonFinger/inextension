@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Thomas",
+    "age": 47,
+    "address": {
+        "street": "Henderson Junction",
+        "city": "Foleyfort",
+        "state": "New Hampshire",
+        "zip": "74502"
+    },
+    "contact": {
+        "phone": "887-812-9445x18983",
+        "servicePhone": "800964763"
+    },
+    "birthday": "1978-08-02",
+    "ip": "207.155.89.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass physical focus must statement. Significant four generation nature nature for maintain.",
+        "bio": "Smile conference shake perhaps health data policy. Decision should upon firm pay couple station. Fill must plan focus sport.\nBoard science great notice. Develop political contain."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
