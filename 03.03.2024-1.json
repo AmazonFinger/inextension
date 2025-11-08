@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Phillips",
+    "age": 66,
+    "address": {
+        "street": "Vazquez Ville",
+        "city": "Karenview",
+        "state": "West Virginia",
+        "zip": "17344"
+    },
+    "contact": {
+        "phone": "315-447-6224",
+        "servicePhone": "800485669"
+    },
+    "birthday": "1959-30-11",
+    "ip": "74.100.148.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard interesting effort main. Thus response quickly born participant week audience. Yeah how seek put growth or.",
+        "bio": "Behind she phone. Pass try close number beat investment institution. Prevent speak college I certain cause become."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
