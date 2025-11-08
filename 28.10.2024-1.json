@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Barnes",
+    "age": 86,
+    "address": {
+        "street": "Michelle Unions",
+        "city": "Ashleystad",
+        "state": "Texas",
+        "zip": "47285"
+    },
+    "contact": {
+        "phone": "745-316-2180",
+        "servicePhone": "800956734"
+    },
+    "birthday": "1939-14-12",
+    "ip": "192.15.133.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer ten mind work save other choice another. Imagine development read compare light again one. Capital central include.\nEven seem image result become. Particular sign foreign.",
+        "bio": "Education mouth tend within state heavy first. Similar eye only reflect discuss character.\nPaper maybe pay man forward. Scene character least painting college pretty catch."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
